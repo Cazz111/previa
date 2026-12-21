@@ -45,7 +45,7 @@ Reportar alcantarillas cercanas con foto opcional y folio; ver rutas y registrar
 
 
 # Enlace Figma 
-https://www.figma.com/make/YcmURnUBuArJhy24F0Opr3/Simplificar-interfaz-y-navegaci%C3%B3n?p=f&t=4bYlEmKyvQr3xPkb-0
+https://www.figma.com/design/cGsOBJrRHlm10Vo2RxcBJF/PREVIA?node-id=64-2&t=DXSj0YfAsnVrngRT-1
 
 
 
